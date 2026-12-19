@@ -54,7 +54,7 @@ export const weddingMeta = {
 export const deitiesGu = [
   '॥ શ્રી વારાહી માતાય નમઃ ॥',
   '॥ શ્રી બુટ ભવાની માતાય નમઃ ॥',
-  '॥ શ્રી સાંદિડા મહાદેવ દાદા ॥',
+  '॥ જય સાંઢીડા દાદા ॥',
   '॥ શ્રી ભીમાશંકર દાદા ॥',
 ]
 
@@ -82,9 +82,9 @@ export const kankotriPoetry = {
     'રિદ્ધિ સિદ્ધિ સહિત પધારજો શ્રી બ્રહ્મા, વિષ્ણુ, મહેશ ॥',
   ],
   invitationBodyGu:
-    'સહર્ષ ખુશાલી સાથે જણાવવાનું કે અમારા કુળદેવી શ્રી વારાહી માતાજી, શ્રી ભીમાશંકર દાદા તથા શ્રી સાંદિડા મહાદેવ દાદાની અસીમ કૃપાથી વિક્રમ સંવત ૨૦૮૩ પોષ વદ - ૧૧ ને મંગળવાર તા. ૦૨-૦૨-૨૦૨૭ ના શુભ દિવસે તોરણ નિરધાર્યા છે, તો આ માંગલિક પ્રસંગે નવયુગલને અંતરના આશીર્વાદ આપવા આપ સહકુટુંબ પધારી શોભામાં અભિવૃદ્ધિ કરશોજી.',
+    'સહર્ષ ખુશાલી સાથે જણાવવાનું કે અમારા કુળદેવી શ્રી વારાહી માતાજી, શ્રી ભીમાશંકર દાદા તથા શ્રી સાંઢીડા દાદાની અસીમ કૃપાથી વિક્રમ સંવત ૨૦૮૩ પોષ વદ - ૧૧ ને મંગળવાર તા. ૦૨-૦૨-૨૦૨૭ ના શુભ દિવસે તોરણ નિરધાર્યા છે, તો આ માંગલિક પ્રસંગે નવયુગલને અંતરના આશીર્વાદ આપવા આપ સહકુટુંબ પધારી શોભામાં અભિવૃદ્ધિ કરશોજી.',
   englishSummary:
-    'With the divine grace of Kuldevi Shree Varahi Mataji, Shree Bhimashankar Dada, and Shree Sandida Mahadev Dada, we cordially invite you and your family to bless Karnik & Pratibha on Vikram Samvat 2083, Tuesday, 2nd February 2027.',
+    'With the divine grace of Kuldevi Shree Varahi Mataji, Shree Bhimashankar Dada, and Shree Sandhida Dada, we cordially invite you and your family to bless Karnik & Pratibha on Vikram Samvat 2083, Tuesday, 2nd February 2027.',
 }
 
 export const tahukoVerse = {
@@ -223,8 +223,8 @@ export const ceremonies: CeremonyPin[] = [
     titleEn: 'Jaan Prasthan',
     dateGu: 'તા. ૦૨-૦૨-૨૦૨૭, મંગળવાર',
     dateEn: 'Tuesday, 2nd Feb 2027',
-    timeGu: 'સવારે ૮-૧૫ કલાકે બોરલા મુકામે જશે',
-    timeEn: '8:15 AM (To Borla)',
+    timeGu: 'સવારે ૭:૧૫ કલાકે બોરલા મુકામે જશે',
+    timeEn: '7:15 AM (To Borla)',
     hostGu: 'નિવેદક: અ.સૌ. માધુરીબેન દર્શનભાઈ જોષી',
     hostEn: 'Hosted by: Smt. Madhuriben Darshanbhai Joshi',
     venueGu: 'ગામ બોરલા, તા. તળાજા, જિ. ભાવનગર',
@@ -235,7 +235,7 @@ export const ceremonies: CeremonyPin[] = [
     dressCodeEn: 'Traditional with Safa',
     swatches: ['#B8332A', '#0F5C5C', '#D4931E'],
     mapCoords: { x: 46, y: 80 },
-    calendarStart: '20270202T081500',
+    calendarStart: '20270202T071500',
     calendarEnd: '20270202T103000',
   },
   {
@@ -246,8 +246,8 @@ export const ceremonies: CeremonyPin[] = [
     titleEn: 'Swaruchi Bhojan (Dinner)',
     dateGu: 'તા. ૦૨-૦૨-૨૦૨૭, મંગળવાર',
     dateEn: 'Tuesday, 2nd Feb 2027',
-    timeGu: 'સાંજે ૮-૧૫ કલાકેથી આપના આગમન સુધી',
-    timeEn: '8:15 PM onwards',
+    timeGu: 'સાંજે ૭:૧૫ કલાકેથી આપના આગમન સુધી',
+    timeEn: '7:15 PM onwards',
     hostGu: 'નિવેદક: અ.સૌ. અરૂણાબેન પ્રવિણભાઈ જોષી',
     hostEn: 'Hosted by: Smt. Arunaben Pravinbhai Joshi',
     venueGu: '“હોટલ હેત પેલેસ”, ત્રાપજ, મનાર, અલંગ રોડ',
@@ -258,7 +258,7 @@ export const ceremonies: CeremonyPin[] = [
     dressCodeEn: 'Festive Elegant',
     swatches: ['#1E2320', '#D4931E', '#FBF6EC'],
     mapCoords: { x: 80, y: 74 },
-    calendarStart: '20270202T201500',
+    calendarStart: '20270202T191500',
     calendarEnd: '20270202T230000',
   },
 ]
@@ -338,17 +338,14 @@ export const familyDirectory = {
   mosalPakshGu: [
     'સ્વ. મગનલાલ ગૌરીશંકર જોષી',
     'સ્વ. ટીનાબેન અલ્પેશકુમાર બધેકા (બહેન)',
-    'શ્રી ચેતનભાઈ અરૂણભાઈ દવે',
     'શ્રી ભવદીપભાઈ અરૂણભાઈ દવે (જયપુર)',
   ],
   bhanejGu: [
     'ચિ. આદિત્ય ધિરેન્દ્રકુમાર પંડ્યા',
     'ચિ. યશાંગ રાજુભાઈ વ્યાસ',
-    'શ્રી કુલદીપ ધર્મેન્દ્રકુમાર રાણા',
-    'ચિ. વત્સલ ધર્મેન્દ્રકુમાર રાણા',
     'ચિ. ઋષભ જયપ્રકાશ દવે',
   ],
-  firmGu: 'શ્રી મહર્ષિ નેચરકેર ● નવકાર મેડિકલ સ્ટોર, સુરત',
+  firmGu: 'શ્રી મહર્ષિ નેચરકેર ● નવકાર મેડિકલ સ્ટોર, સુરત ● દર્શન સ્ટુડિયો, ભાવનગર',
 }
 
 export const rsvpConfig = {
