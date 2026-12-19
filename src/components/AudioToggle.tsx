@@ -3,10 +3,14 @@ import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 const AUDIO_SRC = './audio/laal-ishq.mp3'
+const LOOP_START_SEC = 60 // 1:00
+const LOOP_END_SEC = 120  // 2:00
+const BASE_VOLUME = 0.55
+const FADE_SEC = 1.5
 
 /**
- * Plays the Shehnai instrumental MP3 loop with automatic fallback to a gentle
- * Web Audio API Tanpura drone if playback is blocked or unavailable.
+ * Plays a clean 1:00–2:00 excerpt of Laal Ishq (Instrumental) in a smooth
+ * cross-faded loop, with automatic fallback to a gentle Web Audio Tanpura drone.
  */
 export function AudioToggle({ compact = false }: { compact?: boolean }) {
   const { t } = useTranslation()
@@ -69,7 +73,10 @@ export function AudioToggle({ compact = false }: { compact?: boolean }) {
       const audio = audioRef.current
       if (audio) {
         try {
-          audio.volume = 0.55
+          if (audio.currentTime < LOOP_START_SEC || audio.currentTime >= LOOP_END_SEC) {
+            audio.currentTime = LOOP_START_SEC
+          }
+          audio.volume = BASE_VOLUME
           await audio.play()
           setPlaying(true)
           return
@@ -95,11 +102,51 @@ export function AudioToggle({ compact = false }: { compact?: boolean }) {
 
   useEffect(() => {
     const audioEl = audioRef.current
+
+    const handleTimeUpdate = () => {
+      if (!audioEl || audioEl.paused) return
+      const now = audioEl.currentTime
+
+      if (now >= LOOP_END_SEC || now < LOOP_START_SEC - 0.5) {
+        audioEl.currentTime = LOOP_START_SEC
+        audioEl.volume = 0.05
+        return
+      }
+
+      // Smooth fade-in right after LOOP_START_SEC
+      if (now < LOOP_START_SEC + FADE_SEC) {
+        const ratio = Math.max(0, Math.min(1, (now - LOOP_START_SEC) / FADE_SEC))
+        audioEl.volume = Math.max(0.05, ratio * BASE_VOLUME)
+      } else if (now > LOOP_END_SEC - FADE_SEC) {
+        // Smooth fade-out right before LOOP_END_SEC
+        const ratio = Math.max(0, Math.min(1, (LOOP_END_SEC - now) / FADE_SEC))
+        audioEl.volume = Math.max(0.05, ratio * BASE_VOLUME)
+      } else {
+        audioEl.volume = BASE_VOLUME
+      }
+    }
+
+    const handleLoadedMetadata = () => {
+      if (audioEl && audioEl.currentTime < LOOP_START_SEC) {
+        try {
+          audioEl.currentTime = LOOP_START_SEC
+        } catch {
+          // ignore on older browsers
+        }
+      }
+    }
+
     const onStartMusic = () => {
       void toggleAudio(true)
     }
+
+    audioEl?.addEventListener('timeupdate', handleTimeUpdate)
+    audioEl?.addEventListener('loadedmetadata', handleLoadedMetadata)
     window.addEventListener('kankotri:start-music', onStartMusic)
+
     return () => {
+      audioEl?.removeEventListener('timeupdate', handleTimeUpdate)
+      audioEl?.removeEventListener('loadedmetadata', handleLoadedMetadata)
       window.removeEventListener('kankotri:start-music', onStartMusic)
       audioEl?.pause()
       if (ctxRef.current) {
@@ -112,7 +159,7 @@ export function AudioToggle({ compact = false }: { compact?: boolean }) {
 
   return (
     <>
-      <audio ref={audioRef} src={AUDIO_SRC} loop preload="none" />
+      <audio ref={audioRef} src={AUDIO_SRC} preload="none" />
       <button
         type="button"
         onClick={() => void toggleAudio()}
