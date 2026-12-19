@@ -1,0 +1,152 @@
+import i18n from 'i18next'
+import { initReactI18next } from 'react-i18next'
+
+const resources = {
+  gu: {
+    translation: {
+      sacredInvocation: '॥ શ્રી ગણેશાય નમઃ ॥',
+      kankotriTag: 'શુભ લગ્ન કંકોત્રી',
+      scratchPrompt: 'કંકુ-હળદરની મહોર ઘસીને શુભ મુહૂર્ત જુઓ',
+      scratchProgress: 'ખુલી રહ્યું છે',
+      openDirectly: 'સીધી કંકોત્રી ખોલો',
+      welcomeSalutation: 'સ્નેહી શ્રી,',
+      defaultGuest: 'આપ સૌ સ્નેહીજનો અને પરિવાર',
+      inviteVerb: 'ના સાદર આમંત્રણ સાથે,',
+      chapters: {
+        shubharambh: 'શુભારંભ',
+        prasang: 'પ્રસંગ નકશો',
+        sthal: 'સ્થળ અને રોકાણ',
+        parivar: 'પરિવાર પત્રિકા',
+        rsvp: 'આવશો ને?',
+      },
+      countdown: {
+        title: 'શુભ મુહૂર્તને બાકી સમય',
+        days: 'દિવસ',
+        hours: 'કલાક',
+        minutes: 'મિનિટ',
+        seconds: 'સેકન્ડ',
+        today: 'આજે શુભ લગ્ન છે!',
+      },
+      map: {
+        heading: 'ઉત્સવના પ્રસંગો અને સ્થળ નકશો',
+        subheading: 'નકશા પરના કોઈપણ સ્થળ અથવા પ્રસંગ પર ક્લિક કરીને વિગત જુઓ',
+        dressCode: 'પહેરવેશ',
+        muhurat: 'શુભ મુહૂર્ત',
+        venueLabel: 'સ્થળ',
+        addToCalendar: 'કેલેન્ડરમાં ઉમેરો',
+      },
+      venue: {
+        heading: 'સ્થળ અને આતિથ્ય માર્ગદર્શિકા',
+        stayTitle: 'નિમંત્રક નિવાસ અને સંપર્ક',
+        directionsCta: 'ગૂગલ મેપ્સમાં રસ્તો જુઓ',
+      },
+      family: {
+        heading: 'સ્નેહાળ પરિવાર પત્રિકા',
+        blessings: 'લિ. સ્નેહાધિન',
+        hosts: 'નિમંત્રક',
+        maternal: 'મોસાળ પક્ષ અને ભાણેજ',
+        littleOnes: 'ટહુકો',
+      },
+      rsvp: {
+        heading: 'આપની ઉપસ્થિતિ અમારું ગૌરવ છે',
+        subtitle: 'આપના આગમનની જાણ કરીને અને શુભ કંકુ-છાપ લગાવી આશીર્વાદ આપશો.',
+        nameLabel: 'આપનું / પરિવારનું નામ',
+        namePlaceholder: 'દા.ત. શ્રી રાજેશભાઈ પટેલ અને પરિવાર',
+        phoneLabel: 'મોબાઈલ નંબર',
+        attendingYes: 'હર્ષભેર આવીશું',
+        attendingNo: 'દિલગીરી સાથે શુભેચ્છાઓ',
+        guestsLabel: 'કુલ મહેમાનોની સંખ્યા',
+        ceremoniesLabel: 'કયા પ્રસંગોમાં પધારશો?',
+        messageLabel: 'નવદંપતી માટે શુભેચ્છા સંદેશ',
+        messagePlaceholder: 'હાર્દિક શુભેચ્છાઓ...',
+        stampButton: 'કંકુ-થાપો લગાવી આમંત્રણ સ્વીકારો',
+        stampedSuccess: 'આપનો કંકુ આશીર્વાદ સ્વીકારાયો છે!',
+        anotherResponse: 'બીજો પ્રતિસાદ મોકલો',
+        wallTitle: 'તાજેતરના શુભ આશીર્વાદ',
+      },
+      audio: {
+        play: 'શરણાઈ સંગીત ચાલુ કરો',
+        pause: 'સંગીત બંધ કરો',
+      },
+    },
+  },
+  en: {
+    translation: {
+      sacredInvocation: '॥ Shree Ganeshaya Namah ॥',
+      kankotriTag: 'Shubh Lagna Kankotri',
+      scratchPrompt: 'Rub the Kumkum-Haldi foil seal to reveal the wedding date',
+      scratchProgress: 'Revealing',
+      openDirectly: 'Open Kankotri directly',
+      welcomeSalutation: 'Warmly welcoming,',
+      defaultGuest: 'Dearest Family & Friends',
+      inviteVerb: 'with folded hands and heartfelt joy,',
+      chapters: {
+        shubharambh: 'Shubharambh',
+        prasang: 'Ceremony Map',
+        sthal: 'Venue & Stay',
+        parivar: 'Family Circle',
+        rsvp: 'RSVP & Blessings',
+      },
+      countdown: {
+        title: 'Counting Down to the Muhurat',
+        days: 'Days',
+        hours: 'Hours',
+        minutes: 'Hours / Min',
+        seconds: 'Sec',
+        today: 'The auspicious wedding day is here!',
+      },
+      map: {
+        heading: 'Interactive Ceremony & Courtyard Map',
+        subheading: 'Tap any pin on the map or ceremony tab to explore timings & attire',
+        dressCode: 'Attire',
+        muhurat: 'Muhurat',
+        venueLabel: 'Venue',
+        addToCalendar: 'Add to Calendar',
+      },
+      venue: {
+        heading: 'Venues & Contact Guide',
+        stayTitle: 'Host Residence & Contact',
+        directionsCta: 'Open in Google Maps',
+      },
+      family: {
+        heading: 'Family & Elders Directory',
+        blessings: 'Li. Snehadhin',
+        hosts: 'Nimantrak (Hosts)',
+        maternal: 'Mosal Paksh & Bhanej',
+        littleOnes: 'Tahuko (Little Ones)',
+      },
+      rsvp: {
+        heading: 'Your Presence Is Our Greatest Joy',
+        subtitle: 'Confirm your attendance and leave a digital Kumkum blessing stamp.',
+        nameLabel: 'Your Name / Family Name',
+        namePlaceholder: 'e.g. Rajeshbhai Patel & Family',
+        phoneLabel: 'Mobile Number',
+        attendingYes: 'Joyfully Attending',
+        attendingNo: 'Sending Warm Wishes',
+        guestsLabel: 'Total Guests',
+        ceremoniesLabel: 'Ceremonies Attending',
+        messageLabel: 'Blessing or Note for the Couple',
+        messagePlaceholder: 'Wishing you a lifetime of joy...',
+        stampButton: 'Stamp Kumkum Seal & Confirm',
+        stampedSuccess: 'Your Kumkum Blessing & RSVP is Recorded!',
+        anotherResponse: 'Submit Another Response',
+        wallTitle: 'Recent Family Blessings',
+      },
+      audio: {
+        play: 'Play Ambient Shehnai',
+        pause: 'Pause Music',
+      },
+    },
+  },
+}
+
+i18n.use(initReactI18next).init({
+  resources,
+  lng: 'gu',
+  fallbackLng: 'gu',
+  interpolation: {
+    escapeValue: false,
+  },
+})
+
+export default i18n

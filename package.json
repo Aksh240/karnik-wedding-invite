@@ -1,0 +1,35 @@
+{
+  "name": "gujarati-wedding-invite",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint src",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/hind-vadodara": "^5.2.0",
+    "@fontsource/noto-serif-gujarati": "^5.2.0",
+    "@fontsource/rasa": "^5.2.0",
+    "@fontsource/shrikhand": "^5.2.0",
+    "framer-motion": "^12.23.24",
+    "i18next": "^27.2.13",
+    "lucide-react": "^1.93.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-i18next": "^18.0.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.16",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "oxlint": "^1.88.0",
+    "tailwindcss": "^4.1.16",
+    "typescript": "~6.0.3",
+    "vite": "^8.3.4"
+  }
+}
